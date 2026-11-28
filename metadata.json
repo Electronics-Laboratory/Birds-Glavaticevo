@@ -1,0 +1,6 @@
+{
+  "name": "The Gardens of EDEN: Terra Carta",
+  "description": "A prestige botanical showcase inspired by the Terra Carta and historical Bosnian regency, featuring an exotic aviary and lush gardens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
